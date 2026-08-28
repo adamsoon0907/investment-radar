@@ -1,0 +1,76 @@
+ticker,category,sector,in_portfolio,notes
+COIN,Crypto Related,Crypto,true,Core holding - crypto exchange
+RIOT,Crypto Related,Crypto,true,Core holding - crypto miner
+CRCL,Crypto Related,Crypto,true,Core holding - crypto related
+BULL,Crypto Related,Crypto,false,Watching
+MSTR,Crypto Related,Crypto,false,Bitcoin treasury strategy
+HOOD,Crypto Related,Fintech,false,Retail trading platform
+IBIT,Crypto Related,Crypto,false,Bitcoin ETF
+STRC,Crypto Related,Crypto,false,Watching
+RKLB,Space,Aerospace,false,Rocket Lab - small launch
+ASTS,Space,Aerospace,false,AST SpaceMobile - satellite broadband
+LUNR,Space,Aerospace,true,Core holding - lunar logistics
+SPCX,Space,Aerospace,false,Space ETF
+ACHR,Space,Aerospace,false,Archer Aviation - eVTOL
+NASA,Space,Aerospace,false,Watching
+NBIS,AI Cloud Computing,Technology,false,Watching
+ALAB,AI Cloud Computing,Technology,false,Astera Labs - AI connectivity
+CRWV,AI Cloud Computing,Technology,false,CoreWeave - AI cloud
+IREN,AI Cloud Computing,Technology,false,Iris Energy - AI compute
+APLD,AI Cloud Computing,Technology,false,Applied Digital - AI infrastructure
+OKLO,AI Energy,Energy,false,Nuclear microreactors
+CEG,AI Energy,Energy,false,Constellation Energy - nuclear
+BE,AI Energy,Energy,false,Bloom Energy - fuel cells
+VRT,AI Energy,Energy,false,Vertiv - data center power
+UUUU,Rare Materials,Materials,false,Energy Fuels - uranium
+MP,Rare Materials,Materials,false,MP Materials - rare earth
+USAR,Rare Materials,Materials,false,Watching
+MRVL,Photonics,Semiconductors,false,Marvell - custom AI chips
+POET,Photonics,Semiconductors,false,POET Technologies - optical
+LITE,Photonics,Semiconductors,false,Lumentum - optical components
+AAOI,Photonics,Semiconductors,false,Applied Optoelectronics
+COHR,Photonics,Semiconductors,false,Coherent - photonics
+NVDA,Semiconductors,Semiconductors,false,Core AI chip supplier
+AMD,Semiconductors,Semiconductors,false,AMD - GPU and CPU
+GOOG,Semiconductors,Technology,false,Google - TPU and AI
+MU,Semiconductors,Semiconductors,false,Micron - HBM memory
+SOXL,Semiconductors,Semiconductors,false,3x Semiconductor ETF
+LRCX,Semiconductors,Semiconductors,false,Lam Research - chip equipment
+ASML,Semiconductors,Semiconductors,false,ASML - EUV lithography
+AMAT,Semiconductors,Semiconductors,false,Applied Materials - equipment
+CEVA,Semiconductors,Semiconductors,false,CEVA - semiconductor IP
+TER,Semiconductors,Semiconductors,false,Teradyne - chip testing
+AVGO,Semiconductors,Semiconductors,false,Broadcom - networking chips
+CDNS,EDA Design,Technology,false,Cadence - EDA software
+SNPS,EDA Design,Technology,false,Synopsys - EDA software
+ARM,EDA Design,Semiconductors,false,ARM Holdings - chip architecture
+PLTR,AI Software,Technology,true,Core holding - AI analytics
+SOUN,AI Software,Technology,false,SoundHound - voice AI
+PATH,AI Software,Technology,false,UiPath - automation
+APP,AI Software,Technology,false,AppLovin - AI advertising
+NTAP,AI Data,Technology,false,NetApp - data infrastructure
+DELL,AI Data,Technology,false,Dell - AI servers
+SNOW,AI Data,Technology,false,Snowflake - data cloud
+ANET,AI Data,Technology,false,Arista Networks - data center networking
+CRWD,Cybersecurity,Technology,false,CrowdStrike - endpoint security
+PANW,Cybersecurity,Technology,false,Palo Alto - network security
+NET,Cybersecurity,Technology,false,Cloudflare - edge security
+UNH,Healthcare,Healthcare,false,UnitedHealth - managed care
+NVO,Healthcare,Healthcare,false,Novo Nordisk - GLP-1
+MRK,Healthcare,Healthcare,false,Merck - pharma
+HIMS,Healthcare,Healthcare,false,Hims and Hers - telehealth
+ISRG,Healthcare,Healthcare,false,Intuitive Surgical - robotics
+TEM,Healthcare,Healthcare,false,Tempus AI - precision medicine
+XOM,Defensive,Energy,false,ExxonMobil - oil major
+JPM,Defensive,Financials,false,JPMorgan - banking
+WMT,Defensive,Consumer,false,Walmart - retail
+NEM,Defensive,Materials,false,Newmont - gold mining
+MELI,Defensive,Consumer,false,MercadoLibre - LatAm ecommerce
+V,Defensive,Financials,false,Visa - payments
+SOFI,Potential,Fintech,false,SoFi - digital banking
+OUST,Potential,Technology,false,Ouster - lidar sensors
+SYM,Potential,Technology,false,Symbotic - warehouse robotics
+MSFT,Potential,Technology,false,Microsoft - AI and cloud
+ONDS,Potential,Technology,false,Ondas Holdings - watching
+IONQ,Potential,Technology,false,IonQ - quantum computing
+TSLA,Potential,Automotive,false,Tesla - EV and AI
